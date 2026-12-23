@@ -1,7 +1,7 @@
 # THA — VerveStacks Model
 
 !!! info "Model Info"
-    **Generated:** 2026-12-21 17:35:59  |  **ISO Code:** `THA`
+    **Generated:** 2026-12-23 16:31:18  |  **ISO Code:** `THA`
 
 ---
 
